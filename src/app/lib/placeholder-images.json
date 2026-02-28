@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "Kevin First in action",
+      "imageUrl": "https://picsum.photos/seed/kevin-hero/1920/1080",
+      "imageHint": "MC event"
+    },
+    {
+      "id": "profile-portrait",
+      "description": "Official Portrait of Kevin First",
+      "imageUrl": "https://picsum.photos/seed/kevin-profile/800/1200",
+      "imageHint": "portrait professional"
+    },
+    {
+      "id": "event-bataclan",
+      "description": "Event at Bataclan",
+      "imageUrl": "https://picsum.photos/seed/bataclan/800/1200",
+      "imageHint": "concert venue"
+    },
+    {
+      "id": "event-casino",
+      "description": "Event at Casino de Paris",
+      "imageUrl": "https://picsum.photos/seed/casino/800/1200",
+      "imageHint": "theater stage"
+    },
+    {
+      "id": "event-zenith",
+      "description": "Event at Zenith",
+      "imageUrl": "https://picsum.photos/seed/zenith/800/1200",
+      "imageHint": "arena concert"
+    }
+  ]
+}
